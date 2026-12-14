@@ -6,6 +6,6 @@ module go.dokimi.dev/spec
 go 1.27.2
 
 require (
-	github.com/google/jsonschema-go v0.4.3
-	go.dokimi.dev/assert v0.20.0
+	github.com/google/jsonschema-go v0.4.4
+	go.dokimi.dev/assert v0.23.0
 )
